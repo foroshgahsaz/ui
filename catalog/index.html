@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>کاتالوگ — نمونه Turn.js</title>
+  <link rel="stylesheet" href="css/catalog.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="vendor/turn.min.js"></script>
+</head>
+<body>
+  <header class="toolbar" role="banner">
+    <button type="button" id="btn-prev" class="toolbar__btn" aria-label="صفحه قبل">
+      <span aria-hidden="true">‹</span>
+    </button>
+  <p class="toolbar__status">
+    <span id="page-current">۱</span>
+    <span class="toolbar__divider">/</span>
+    <span id="page-total">۱۶</span>
+  </p>
+    <button type="button" id="btn-next" class="toolbar__btn" aria-label="صفحه بعد">
+      <span aria-hidden="true">›</span>
+    </button>
+  </header>
+
+  <main class="stage" role="main">
+    <div id="catalog" class="catalog" aria-label="کاتالوگ محصولات">
+      <!-- جلد جلو -->
+      <div class="hard page cover cover--front">
+        <div class="cover__inner">
+          <p class="cover__eyebrow">مجموعه ۱۴۰۵</p>
+          <h1 class="cover__title">کاتالوگ محصولات</h1>
+          <p class="cover__subtitle">نمونه پیاده‌سازی مشابه Turn.js #docs/16</p>
+          <p class="cover__hint">گوشه صفحه را بکشید یا دکمه‌ها را بزنید</p>
+        </div>
+      </div>
+      <div class="hard page cover cover--front-back"></div>
+
+      <!-- ۱۶ صفحه محتوا -->
+      <div class="page sheet" data-page="۱">
+        <header class="sheet__head">
+          <h2>معرفی</h2>
+          <span class="sheet__num">۰۱</span>
+        </header>
+        <p class="sheet__lead">
+          این نمونه با کتابخانه <strong>turn.js</strong> ساخته شده است؛ در دسکتاپ دو صفحه کنار هم و در موبایل تک‌صفحه با قابلیت ورق‌زدن لمسی.
+        </p>
+        <ul class="sheet__list">
+          <li>حالت <code>display: double</code> برای عرض بالای ۷۶۸px</li>
+          <li>حالت <code>display: single</code> برای موبایل</li>
+          <li>تغییر اندازه خودکار هنگام چرخش صفحه</li>
+        </ul>
+      </div>
+
+      <div class="page sheet" data-page="۲">
+        <header class="sheet__head">
+          <h2>محصول ۱</h2>
+          <span class="sheet__num">۰۲</span>
+        </header>
+        <div class="product">
+          <div class="product__visual product__visual--a" aria-hidden="true"></div>
+          <div class="product__body">
+            <h3>چراغ مطالعه LED</h3>
+            <p>مصرف کم انرژی، نور گرم قابل تنظیم، مناسب میز کار.</p>
+            <p class="product__price">۲٬۴۵۰٬۰۰۰ تومان</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page sheet" data-page="۳">
+        <header class="sheet__head">
+          <h2>محصول ۲</h2>
+          <span class="sheet__num">۰۳</span>
+        </header>
+        <div class="product">
+          <div class="product__visual product__visual--b" aria-hidden="true"></div>
+          <div class="product__body">
+            <h3>ماوس بی‌سیم ارگونومیک</h3>
+            <p>طراحی راست‌دست، اتصال بلوتوث ۵٫۰، عمر باتری ۹۰ روز.</p>
+            <p class="product__price">۱٬۸۹۰٬۰۰۰ تومان</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page sheet" data-page="۴">
+        <header class="sheet__head">
+          <h2>محصول ۳</h2>
+          <span class="sheet__num">۰۴</span>
+        </header>
+        <div class="product">
+          <div class="product__visual product__visual--c" aria-hidden="true"></div>
+          <div class="product__body">
+            <h3>هدست حذف نویز</h3>
+            <p>مناسب سفر و دفتر، شارژ USB-C، تا ۳۰ ساعت پخش.</p>
+            <p class="product__price">۵٬۲۰۰٬۰۰۰ تومان</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page sheet" data-page="۵">
+        <header class="sheet__head">
+          <h2>محصول ۴</h2>
+          <span class="sheet__num">۰۵</span>
+        </header>
+        <div class="product">
+          <div class="product__visual product__visual--d" aria-hidden="true"></div>
+          <div class="product__body">
+            <h3>پایه لپ‌تاپ آلومینیومی</h3>
+            <p>تهویه بهتر، زاویه قابل تنظیم، تا ۱۷ اینچ.</p>
+            <p class="product__price">۹۸۰٬۰۰۰ تومان</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page sheet" data-page="۶">
+        <header class="sheet__head">
+          <h2>محصول ۵</h2>
+          <span class="sheet__num">۰۶</span>
+        </header>
+        <div class="product">
+          <div class="product__visual product__visual--e" aria-hidden="true"></div>
+          <div class="product__body">
+            <h3>کیبورد مکانیکال</h3>
+            <p>سوییچ قرمز، نور پس‌زمینه RGB، فرمت ۷۵٪.</p>
+            <p class="product__price">۳٬۶۵۰٬۰۰۰ تومان</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page sheet" data-page="۷">
+        <header class="sheet__head">
+          <h2>محصول ۶</h2>
+          <span class="sheet__num">۰۷</span>
+        </header>
+        <div class="product">
+          <div class="product__visual product__visual--f" aria-hidden="true"></div>
+          <div class="product__body">
+            <h3>وب‌کم Full HD</h3>
+            <p>تصویر ۱۰۸۰p، میکروفون داخلی، مناسب جلسات آنلاین.</p>
+            <p class="product__price">۱٬۲۵۰٬۰۰۰ تومان</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page sheet" data-page="۸">
+        <header class="sheet__head">
+          <h2>مجموعه اداری</h2>
+          <span class="sheet__num">۰۸</span>
+        </header>
+        <p class="sheet__lead">
+          بسته پیشنهادی شامل ماوس، پد ماوس و پایه لپ‌تاپ با ۱۵٪ تخفیف برای سفارش‌های عمده.
+        </p>
+        <table class="sheet__table">
+          <thead>
+            <tr><th>قلم</th><th>قیمت واحد</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>ماوس</td><td>۱٬۸۹۰٬۰۰۰</td></tr>
+            <tr><td>پد</td><td>۳۵۰٬۰۰۰</td></tr>
+            <tr><td>پایه</td><td>۹۸۰٬۰۰۰</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="page sheet" data-page="۹">
+        <header class="sheet__head">
+          <h2>محصول ۷</h2>
+          <span class="sheet__num">۰۹</span>
+        </header>
+        <div class="product">
+          <div class="product__visual product__visual--g" aria-hidden="true"></div>
+          <div class="product__body">
+            <h3>پاوربانک ۲۰۰۰۰mAh</h3>
+            <p>دو پورت USB-C، شارژ سریع ۳۵ وات.</p>
+            <p class="product__price">۱٬۴۲۰٬۰۰۰ تومان</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page sheet" data-page="۱۰">
+        <header class="sheet__head">
+          <h2>محصول ۸</h2>
+          <span class="sheet__num">۱۰</span>
+        </header>
+        <div class="product">
+          <div class="product__visual product__visual--h" aria-hidden="true"></div>
+          <div class="product__body">
+            <h3>مانیتور ۲۷ اینچ</h3>
+            <p>IPS، ۷۵ هرتز، پورت HDMI و DisplayPort.</p>
+            <p class="product__price">۱۲٬۵۰۰٬۰۰۰ تومان</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page sheet" data-page="۱۱">
+        <header class="sheet__head">
+          <h2>ارسال و گارانتی</h2>
+          <span class="sheet__num">۱۱</span>
+        </header>
+        <ul class="sheet__list">
+          <li>ارسال رایگان برای سفارش بالای ۵ میلیون تومان</li>
+          <li>گارانتی ۱۸ ماهه برای تمام محصولات الکترونیکی</li>
+          <li>امکان مرجوعی ۷ روزه مطابق قوانین</li>
+        </ul>
+      </div>
+
+      <div class="page sheet" data-page="۱۲">
+        <header class="sheet__head">
+          <h2>تماس</h2>
+          <span class="sheet__num">۱۲</span>
+        </header>
+        <p class="sheet__lead">برای سفارش عمده یا مشاوره با واحد فروش تماس بگیرید.</p>
+        <dl class="contact">
+          <div><dt>تلفن</dt><dd>۰۲۱-۱۲۳۴۵۶۷۸</dd></div>
+          <div><dt>ایمیل</dt><dd>sales@example.com</dd></div>
+          <div><dt>وب‌سایت</dt><dd>www.example.com</dd></div>
+        </dl>
+      </div>
+
+      <div class="page sheet" data-page="۱۳">
+        <header class="sheet__head">
+          <h2>نکات فنی</h2>
+          <span class="sheet__num">۱۳</span>
+        </header>
+        <p class="sheet__lead">
+          این دمو از API رویداد <code>turned</code> برای به‌روزرسانی شمارنده استفاده می‌کند و با
+          <code>resize</code> و تغییر <code>display</code> به چیدمان واکنش‌گرا می‌ماند.
+        </p>
+      </div>
+
+      <div class="page sheet" data-page="۱۴">
+        <header class="sheet__head">
+          <h2>صفحه خالی</h2>
+          <span class="sheet__num">۱۴</span>
+        </header>
+        <p class="sheet__muted">فضای رزرو برای تصاویر یا محتوای بعدی کاتالوگ شما.</p>
+      </div>
+
+      <div class="page sheet" data-page="۱۵">
+        <header class="sheet__head">
+          <h2>صفحه خالی</h2>
+          <span class="sheet__num">۱۵</span>
+        </header>
+        <p class="sheet__muted">می‌توانید صفحات را با تصویر پس‌زمینه مانند نمونه magazine در turn.js پر کنید.</p>
+      </div>
+
+      <div class="page sheet" data-page="۱۶">
+        <header class="sheet__head">
+          <h2>پایان فهرست</h2>
+          <span class="sheet__num">۱۶</span>
+        </header>
+        <p class="sheet__lead">از همراهی شما سپاسگزاریم.</p>
+      </div>
+
+      <!-- جلد عقب -->
+      <div class="hard page cover cover--back-back"></div>
+      <div class="hard page cover cover--back">
+        <div class="cover__inner cover__inner--back">
+          <p class="cover__brand">UI / Catalog Sample</p>
+          <p class="cover__meta">ساخته‌شده با turn.js — BSD (نسخه ۳)</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <p class="hint" id="layout-hint" hidden></p>
+
+  <script src="js/catalog.js"></script>
+</body>
+</html>
