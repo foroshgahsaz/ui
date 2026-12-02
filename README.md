@@ -2,4 +2,4 @@
 
 ## نمونه‌ها
 
-- [`catalog/`](catalog/) — کاتالوگ ورق‌زدنی با [turn.js](http://www.turnjs.com/) (۱۶ صفحه، تک‌صفحه در موبایل و دوصفحه در دسکتاپ)
+- [`catalog/`](catalog/) — کاتالوگ استاتیک ام‌جی‌اچ (مطابق [mgh-shop.ir/catalog.php](https://mgh-shop.ir/catalog.php)، ۵۱ صفحه + turn.js)
