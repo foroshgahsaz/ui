@@ -1,6 +1,9 @@
 # کاتالوگ ام جی اچ (استاتیک)
 
-نسخهٔ استاتیک از [mgh-shop.ir/catalog.php](https://mgh-shop.ir/catalog.php) — همان UI، turn.js، ۵۱ صفحه و دارایی‌های محلی.
+دو مرحله:
+
+1. **صفحه دسته‌بندی** (استایل جدا، الهام از چینی‌بازار) — سه دسته اصلی + پاپ‌آپ زیرمجموعه
+2. **فلیپ‌بوک** — پس از انتخاب زیردسته، محصولات از داده استاتیک `data/products/*.json` (منبع: [chinibazar.ir](https://chinibazar.ir))
 
 ## اجرا
 
@@ -9,23 +12,23 @@ cd catalog
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-مرورگر: `http://127.0.0.1:8080`
-
 ## ساختار
 
 | مسیر | توضیح |
 |------|--------|
-| `index.html` | صفحات flipbook (استاتیک؛ بعداً از PHP/API جایگزین می‌شود) |
-| `css/catalog.css` | استایل (مطابق سایت مرجع) |
-| `js/catalog.js` | turn.js: `single` موبایل، `double` دسکتاپ، RTL |
-| `assets/` | تصاویر محصولات و دسته‌ها |
+| `data/categories.json` | درخت دسته‌ها (مطابق منوی چینی‌بازار) |
+| `data/products/*.json` | لیست محصولات هر زیردسته |
+| `tools/scrape-chinibazar.py` | به‌روزرسانی داده از سایت |
+| `js/category-gate.js` | UI انتخاب دسته + مودال |
+| `js/catalog.js` | ساخت صفحات و turn.js |
+| `partials/mgh-static-book.html` | آرشیو کاتالوگ ۵۱ صفحهٔ قبلی |
 
-## رفتار
+## به‌روزرسانی محصولات
 
-- موبایل (`<768px`): یک صفحه، `direction: rtl`، گوشه‌های `tl,tr`
-- دسکتاپ: دو صفحه، نوار پایین (قبلی / شمارنده / بعدی / تمام‌صفحه)
-- وابستگی CDN: jQuery 1.12 و turn.js 3
+```bash
+python3 tools/scrape-chinibazar.py
+```
 
 ## مرحله بعد (داینامیک)
 
-محتوای داخل `#book` را می‌توان از PHP یا API تولید کرد؛ `catalog.js` و CSS بدون تغییر اساسی باقی می‌مانند.
+جایگزینی `$.getJSON` با API لاراول و حذف اسکرپ دستی؛ ساختار `categories.json` و قالب صفحات محصول ثابت می‌ماند.
