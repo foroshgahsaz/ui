@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 216 12% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 216 12% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 216 12% 11%;
+    --primary: 254 100% 59%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 20% 97%;
+    --secondary-foreground: 216 12% 11%;
+    --muted: 240 20% 97%;
+    --muted-foreground: 216 8% 46%;
+    --accent: 5 100% 63%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 5 100% 63%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 16% 91%;
+    --input: 220 16% 91%;
+    --ring: 254 100% 59%;
+    --radius: 0.75rem;
+    --shadow-2xs: 0 1px 2px 0 hsl(216 12% 11% / 0.03);
+    --shadow-xs: 0 1px 3px 0 hsl(216 12% 11% / 0.05);
+    --shadow-sm: 0 2px 6px -1px hsl(216 12% 11% / 0.06);
+    --shadow: 0 4px 12px -2px hsl(216 12% 11% / 0.08);
+    --shadow-md: 0 8px 24px -4px hsl(216 12% 11% / 0.1);
+    --shadow-lg: 0 16px 40px -8px hsl(216 12% 11% / 0.12);
+    --shadow-xl: 0 24px 56px -12px hsl(216 12% 11% / 0.16);
+    --shadow-2xl: 0 32px 72px -16px hsl(216 12% 11% / 0.22);
+    --font-sans: 'Roboto', 'Vazirmatn', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Libre Caslon Text', ui-serif, Georgia, serif;
+    --font-mono: 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans);
+  }
+
+  :focus-visible {
+    outline: none;
+  }
+}
+
+@layer components {
+  .surface-card {
+    @apply rounded-2xl border border-border bg-card shadow-sm;
+  }
+
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
