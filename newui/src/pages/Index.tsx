@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { toast } from 'sonner';
@@ -438,6 +439,9 @@ const Index = () => {
           </nav>
 
           <div className="flex items-center gap-2">
+            <Button asChild variant="ghost" size="sm" className="hidden h-10 rounded-full px-3 text-sm font-medium text-muted-foreground sm:inline-flex">
+              <Link to="/ops">پنل عملیات اعتباری</Link>
+            </Button>
             <Button asChild size="sm" className="h-10 rounded-full px-5 text-sm font-semibold">
               <a href="#products">شروع انتخاب</a>
             </Button>
