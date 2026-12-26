@@ -1,0 +1,166 @@
+{
+  "providers": [
+    {
+      "slug": "nopi",
+      "name": "نوپی",
+      "channels": [],
+      "audience_segments": ["کارکنان بانک ملی", "فرهنگیان"],
+      "site_status": "active"
+    },
+    {
+      "slug": "beta-refah",
+      "name": "بتا بانک رفاه کارگران",
+      "channels": ["in_person"],
+      "audience_segments": ["مستمری‌بگیران بانک رفاه"],
+      "site_status": "active"
+    },
+    {
+      "slug": "bajet-pay",
+      "name": "باجت‌پی",
+      "channels": ["in_person", "online"],
+      "audience_segments": ["عموم کاربران"],
+      "site_status": "active"
+    },
+    {
+      "slug": "darik",
+      "name": "داریک",
+      "channels": ["in_person", "online"],
+      "audience_segments": ["کارکنان بانک سپه"],
+      "site_status": "active"
+    },
+    {
+      "slug": "snap-pay",
+      "name": "اسنپ‌پی",
+      "channels": ["in_person"],
+      "audience_segments": ["عموم کاربران"],
+      "site_status": "active"
+    },
+    {
+      "slug": "digi-pay",
+      "name": "دیجی‌پی",
+      "channels": ["in_person", "online"],
+      "audience_segments": ["عموم کاربران"],
+      "site_status": "active"
+    },
+    {
+      "slug": "kalapi",
+      "name": "کالاپی",
+      "channels": ["in_person", "online"],
+      "audience_segments": ["عموم کاربران"],
+      "site_status": "active"
+    },
+    {
+      "slug": "refah-welfare-card",
+      "name": "کارت رفاهی بانک رفاه کارگران",
+      "channels": ["in_person", "online"],
+      "audience_segments": ["عموم کاربران"],
+      "site_status": "active"
+    },
+    {
+      "slug": "tara",
+      "name": "تارا",
+      "channels": ["in_person", "online"],
+      "audience_segments": ["عموم کاربران"],
+      "site_status": "active"
+    },
+    {
+      "slug": "vaibe",
+      "name": "وایب",
+      "channels": ["in_person", "online"],
+      "audience_segments": [
+        "طرح ویژه بازنشستگان بانک رفاه",
+        "طرح ویژه حقوق‌بگیران بانک رفاه",
+        "طرح فرارفاه (عموم کاربران)"
+      ],
+      "site_status": "active"
+    },
+    {
+      "slug": "digi-shahr",
+      "name": "دیجی‌شهر",
+      "channels": ["marketplace"],
+      "audience_segments": ["عموم کاربران", "اعضای سازمان نظام پزشکی"],
+      "site_status": "active"
+    },
+    {
+      "slug": "torob-pay",
+      "name": "ترب‌پی",
+      "channels": ["in_person", "online"],
+      "audience_segments": ["عموم کاربران"],
+      "site_status": "active"
+    },
+    {
+      "slug": "green-pay",
+      "name": "گرین‌پی",
+      "channels": ["in_person", "online"],
+      "audience_segments": ["کارکنان بانک کشاورزی", "کشاورزان"],
+      "site_status": "active"
+    },
+    {
+      "slug": "multi-segment",
+      "name": "مولتی‌سگمنت",
+      "channels": ["in_person", "online"],
+      "audience_segments": ["کارکنان مخابرات", "عموم کاربران"],
+      "site_status": "active"
+    },
+    {
+      "slug": "sadad",
+      "name": "سداد",
+      "channels": ["cash_gateway"],
+      "audience_segments": [],
+      "site_status": "active"
+    },
+    {
+      "slug": "parsian-epay",
+      "name": "تجارت الکترونیک پارسیان",
+      "channels": ["cash_gateway"],
+      "audience_segments": [],
+      "site_status": "active"
+    },
+    {
+      "slug": "diba-card",
+      "name": "دیبا کارت",
+      "channels": ["in_person", "online"],
+      "audience_segments": ["ایثارگران و خانواده شاهد", "حقوق‌بگیران بانک دی"],
+      "site_status": "active"
+    },
+    {
+      "slug": "technopay",
+      "name": "تکنوپی",
+      "channels": ["in_person", "online"],
+      "audience_segments": ["عموم کاربران"],
+      "site_status": "active"
+    }
+  ],
+  "task_templates": [
+    {
+      "category": "contract",
+      "title": "بررسی قرارداد و تاریخ تمدید",
+      "priority": "high",
+      "due_offset_days": 7
+    },
+    {
+      "category": "integration",
+      "title": "هماهنگی یکپارچه‌سازی فنی (درگاه / پنل فروشگاه)",
+      "priority": "high",
+      "due_offset_days": 14
+    },
+    {
+      "category": "content",
+      "title": "به‌روزرسانی محتوای سایت (بنر، راهنما، سؤالات متداول)",
+      "priority": "medium",
+      "due_offset_days": 10
+    },
+    {
+      "category": "training",
+      "title": "آموزش فروشگاه و پشتیبانی برای این طرح",
+      "priority": "medium",
+      "due_offset_days": 21
+    },
+    {
+      "category": "compliance",
+      "title": "پایش ماهانه شرایط، سقف اعتبار و مستندات رسمی",
+      "priority": "medium",
+      "due_offset_days": 30
+    }
+  ]
+}

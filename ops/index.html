@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>مدیریت طرح‌های اعتباری — پیش‌نمایش ops</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="app-header__inner">
+        <h1>مدیریت و نظارت طرح‌های اعتباری</h1>
+        <p>چینی‌بازار · پیش‌نمایش HTML (قبل از بک‌اند)</p>
+        <div class="banner-proto">
+          این فایل نمونهٔ محصول است: همان داشبورد، فهرست ۱۸ طرح و صفحهٔ جزئیات. داده فعلاً در مرورگر ذخیره می‌شود؛ مرحلهٔ بعد API در Laravel.
+        </div>
+        <nav class="nav-tabs" aria-label="بخش‌های پنل">
+          <button type="button" data-view="dashboard" class="is-active">داشبورد نظارت</button>
+          <button type="button" data-view="providers">فهرست طرح‌ها</button>
+          <button type="button" id="btn-reset" class="btn btn-sm" style="margin-right: auto">بازنشانی دادهٔ نمونه</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="view-dashboard" class="view is-visible" aria-labelledby="dash-title">
+        <h2 id="dash-title" class="section-title" style="margin-top: 0">داشبورد نظارت</h2>
+        <p class="meta" style="margin-bottom: 18px">
+          جایگزین کارهای پراکنده: وضعیت طرح روی سایت، کار معوق و یادآور پایش را یکجا ببینید.
+        </p>
+        <div class="stats">
+          <div class="card">
+            <h3>طرح فعال روی سایت</h3>
+            <p class="value num" id="stat-active">—</p>
+          </div>
+          <div class="card">
+            <h3>کارهای باز</h3>
+            <p class="value num" id="stat-open">—</p>
+          </div>
+          <div class="card warn">
+            <h3>کار معوق</h3>
+            <p class="value num" id="stat-overdue">—</p>
+          </div>
+          <div class="card">
+            <h3>سررسید این هفته</h3>
+            <p class="value num" id="stat-week">—</p>
+          </div>
+        </div>
+
+        <div class="detail-grid" style="margin-top: 8px">
+          <div>
+            <h3 class="section-title">کارهای معوق</h3>
+            <div class="card">
+              <ul class="queue-list" id="list-overdue"></ul>
+            </div>
+          </div>
+          <div>
+            <h3 class="section-title">سررسید این هفته</h3>
+            <div class="card">
+              <ul class="queue-list" id="list-week"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-providers" class="view" aria-labelledby="list-title">
+        <h2 id="list-title" class="section-title" style="margin-top: 0">فهرست طرح‌های اعتباری</h2>
+        <aside class="toolbar">
+          <input id="filter-q" type="search" placeholder="جستجو نام، مخاطب، مسئول…" />
+          <select id="filter-status" style="width: auto; min-width: 160px">
+            <option value="all">همه وضعیت‌ها</option>
+            <option value="active">فعال روی سایت</option>
+            <option value="paused">متوقف موقت</option>
+            <option value="pending">در حال راه‌اندازی</option>
+            <option value="inactive">غیرفعال</option>
+          </select>
+        </aside>
+        <div class="card table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th>طرح</th>
+                <th>کانال</th>
+                <th>مخاطب</th>
+                <th>وضعیت</th>
+                <th>چک‌لیست</th>
+              </tr>
+            </thead>
+            <tbody id="providers-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="view-detail" class="view" aria-label="جزئیات طرح">
+        <div id="detail-root"></div>
+      </section>
+    </main>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>
