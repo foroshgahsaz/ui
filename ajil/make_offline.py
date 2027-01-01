@@ -117,6 +117,12 @@ def rewrite_links(html: str, depth: int) -> str:
 
 
 def inject_offline_script(html: str) -> str:
+    if 'aria-label^="سبد خرید"' in html and "dialog.drawer" in html:
+        html = re.sub(
+            r"<script>\s*\(function \(\) \{\s*var cartBtn[\s\S]*?</script>\s*",
+            "",
+            html,
+        )
     script = """
 <script>
 (function () {
@@ -130,8 +136,6 @@ def inject_offline_script(html: str) -> str:
 })();
 </script>
 """
-    if "inject_offline_script" in html:
-        return html
     return html.replace("</body>", script + "\n</body>")
 
 
